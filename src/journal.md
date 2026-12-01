@@ -1,0 +1,3 @@
+### What did you accomplish in this phase? In your own words, how does a linked list “store” its elements differently than an array?
+
+I created a Song class and a SinglyLinkedList class  and I created addLast() to add songs to the playlist and display() to print every song out. Then I tested it on three different random songs. A linked list stores it's elements in nodes connected by references that each node has pointing to the next node in the list. While An array uses indexes to go straight to an item instead of tracking down through nodes.
