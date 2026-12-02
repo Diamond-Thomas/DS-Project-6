@@ -1,4 +1,5 @@
 import java.util.Iterator;
+import java.util.Comparator;
 
 public class Main {
 
@@ -38,5 +39,41 @@ public class Main {
         System.out.println("\nPlaylist After Removing Halo:");
 
         playlist.display();
+
+
+
+        //Phase 4
+        System.out.println("\n\n\n SEPARATED PHASE 4 \n");
+
+
+        Comparator<Song> titleComparator =
+                (s1, s2) ->
+                        s1.getTitle()
+                                .compareToIgnoreCase(s2.getTitle());
+
+        Comparator<Song> artistComparator =
+                (s1, s2) ->
+                        s1.getArtist()
+                                .compareToIgnoreCase(s2.getArtist());
+
+        SortedLinkedList byTitle =
+                new SortedLinkedList(titleComparator);
+
+        byTitle.add(0, new Song("Scylla", "Jorge Rivera", 506));
+        byTitle.add(0, new Song("Halo", "Beyonce", 364));
+        byTitle.add(0, new Song("Shape of You", "Ed Sheeran", 653));
+
+        System.out.println("\nSorted By Title:");
+        byTitle.display();
+
+        SortedLinkedList byArtist =
+                new SortedLinkedList(artistComparator);
+
+        byArtist.add(0, new Song("Scylla", "Jorge Rivera", 506));
+        byArtist.add(0, new Song("Halo", "Beyonce", 364));
+        byArtist.add(0, new Song("Shape of You", "Ed Sheeran", 653));
+
+        System.out.println("\nSorted By Artist:");
+        byArtist.display();
     }
 }

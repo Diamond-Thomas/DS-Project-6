@@ -2,7 +2,7 @@ import java.util.Iterator;
 
 public class SinglyLinkedList implements Iterable<Song> {
 
-    private class Node {
+    protected class Node {
         Song data;
         Node next;
 
@@ -12,7 +12,7 @@ public class SinglyLinkedList implements Iterable<Song> {
         }
     }
 
-    private Node head;
+    protected Node head;
 
     public void addLast(Song song) {
         Node newNode = new Node(song);

@@ -13,6 +13,10 @@ public class Song {
         return title;
     }
 
+    public String getArtist() {
+        return artist;
+    }
+
     @Override
     public String toString() {
         return "Title: " + title +

@@ -9,3 +9,7 @@ When a node is removed it is skipped over in the chain so when the remove() is c
 ### Compare the time complexity (Big O) of inserting an element into the middle of a linked list versus an array-based list. Which is more “expensive” in terms of operations, and why?
 
 Inserting into the middle of a linked list and an array-based list are both O(n) time complexities. Arrays are generally more "expensive" because multiple elements may need to be moved while a linked list only updates pointers.
+
+### What is the benefit of using a separate SortedLinkedList class that takes a Comparator in the constructor rather than having a single list with a addSorted method? How does this approach improve the flexibility of your code?
+
+Using a separate SortedLinkedList class makes the code more flexible because different sorting rules can be provided through a Comparator. This lets the same list implementation sort songs by title, artist, or other things without changing the lists code.
