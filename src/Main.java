@@ -8,13 +8,21 @@ public class Main {
 
         playlist.addLast(new Song("Scylla", "Jorge Rivera", 506));
         playlist.addLast(new Song("Halo", "Beyonce", 364));
-        playlist.addLast(new Song("Shape of you", "Ed Sheeran", 653));
+        playlist.addLast(new Song("Shape of You", "Ed Sheeran", 653));
 
-        System.out.println("Playlist:");
+        System.out.println("Original Playlist:");
 
-        for (Song song : playlist) {
-            System.out.println(song);
-        }
+        playlist.display();
+
+        playlist.add(1, new Song("Counting Stars", "OneRepublic", 367));
+
+        System.out.println("\nPlaylist After Insertion:");
+
+        playlist.display();
+
+        System.out.println("\nSong at index 2:");
+
+        System.out.println(playlist.get(2));
 
         Iterator<Song> iterator = playlist.iterator();
 
@@ -27,7 +35,7 @@ public class Main {
             }
         }
 
-        System.out.println("\nPlaylist after removing Halo:");
+        System.out.println("\nPlaylist After Removing Halo:");
 
         playlist.display();
     }

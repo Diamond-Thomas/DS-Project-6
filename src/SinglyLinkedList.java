@@ -40,6 +40,58 @@ public class SinglyLinkedList implements Iterable<Song> {
         }
     }
 
+    public Song get(int index) {
+
+        if (index < 0) {
+            throw new IndexOutOfBoundsException();
+        }
+
+        Node current = head;
+        int currentIndex = 0;
+
+        while (current != null) {
+
+            if (currentIndex == index) {
+                return current.data;
+            }
+
+            current = current.next;
+            currentIndex++;
+        }
+
+        throw new IndexOutOfBoundsException();
+    }
+
+    public void add(int index, Song song) {
+
+        if (index < 0) {
+            throw new IndexOutOfBoundsException();
+        }
+
+        Node newNode = new Node(song);
+
+        if (index == 0) {
+            newNode.next = head;
+            head = newNode;
+            return;
+        }
+
+        Node current = head;
+        int currentIndex = 0;
+
+        while (current != null && currentIndex < index - 1) {
+            current = current.next;
+            currentIndex++;
+        }
+
+        if (current == null) {
+            throw new IndexOutOfBoundsException();
+        }
+
+        newNode.next = current.next;
+        current.next = newNode;
+    }
+
     @Override
     public Iterator<Song> iterator() {
 

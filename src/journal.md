@@ -5,3 +5,7 @@ I created a Song class and a SinglyLinkedList class  and I created addLast() to 
 ### Describe the process of “unlinking” a node. What happens to the pointers when remove() is called, and how does the iterator ensure it doesn’t lose its place in the list?
 
 When a node is removed it is skipped over in the chain so when the remove() is called the pointer points not to the next nod but to the next, next node. My iterator keeps track of the node it returned, the node before it, and the next node it should visit so when remove() runs, it already knows which links need to be updated and where to continue going after.
+
+### Compare the time complexity (Big O) of inserting an element into the middle of a linked list versus an array-based list. Which is more “expensive” in terms of operations, and why?
+
+Inserting into the middle of a linked list and an array-based list are both O(n) time complexities. Arrays are generally more "expensive" because multiple elements may need to be moved while a linked list only updates pointers.
