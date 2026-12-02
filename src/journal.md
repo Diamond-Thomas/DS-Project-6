@@ -1,3 +1,7 @@
 ### What did you accomplish in this phase? In your own words, how does a linked list “store” its elements differently than an array?
 
 I created a Song class and a SinglyLinkedList class  and I created addLast() to add songs to the playlist and display() to print every song out. Then I tested it on three different random songs. A linked list stores it's elements in nodes connected by references that each node has pointing to the next node in the list. While An array uses indexes to go straight to an item instead of tracking down through nodes.
+
+### Describe the process of “unlinking” a node. What happens to the pointers when remove() is called, and how does the iterator ensure it doesn’t lose its place in the list?
+
+When a node is removed it is skipped over in the chain so when the remove() is called the pointer points not to the next nod but to the next, next node. My iterator keeps track of the node it returned, the node before it, and the next node it should visit so when remove() runs, it already knows which links need to be updated and where to continue going after.
