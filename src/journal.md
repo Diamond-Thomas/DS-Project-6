@@ -13,3 +13,7 @@ Inserting into the middle of a linked list and an array-based list are both O(n)
 ### What is the benefit of using a separate SortedLinkedList class that takes a Comparator in the constructor rather than having a single list with a addSorted method? How does this approach improve the flexibility of your code?
 
 Using a separate SortedLinkedList class makes the code more flexible because different sorting rules can be provided through a Comparator. This lets the same list implementation sort songs by title, artist, or other things without changing the lists code.
+
+### What bugs or unexpected behaviors did you encounter while testing your linked list? If you used an AI tutor, what did it suggest, and how did that change your understanding of how pointers work?
+
+While testing my linked list I did not encounter any major bugs.

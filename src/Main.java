@@ -75,5 +75,72 @@ public class Main {
 
         System.out.println("\nSorted By Artist:");
         byArtist.display();
+
+
+
+        // Phase 5 Testings
+
+        System.out.println("\n\n===== PHASE 5 TESTING =====");
+
+        // Test 1: Add to Empty List
+        System.out.println("\nTest 1: Add to Empty List");
+
+        SinglyLinkedList emptyList = new SinglyLinkedList();
+
+        emptyList.addLast(new Song("Test Song", "Test Artist", 100));
+
+        emptyList.display();
+
+
+        // Test 2: Remove First Element
+        System.out.println("\nTest 2: Remove First Element");
+
+        SinglyLinkedList removeFirst = new SinglyLinkedList();
+
+        removeFirst.addLast(new Song("A", "Artist", 100));
+        removeFirst.addLast(new Song("B", "Artist", 100));
+        removeFirst.addLast(new Song("C", "Artist", 100));
+
+        Iterator<Song> firstIterator = removeFirst.iterator();
+
+        firstIterator.next(); // A
+        firstIterator.remove();
+
+        removeFirst.display();
+
+
+        // Test 3: Remove Last Element
+        System.out.println("\nTest 3: Remove Last Element");
+
+        SinglyLinkedList removeLast = new SinglyLinkedList();
+
+        removeLast.addLast(new Song("A", "Artist", 100));
+        removeLast.addLast(new Song("B", "Artist", 100));
+        removeLast.addLast(new Song("C", "Artist", 100));
+
+        Iterator<Song> lastIterator = removeLast.iterator();
+
+        while (lastIterator.hasNext()) {
+
+            Song song = lastIterator.next();
+
+            if (song.getTitle().equals("C")) {
+                lastIterator.remove();
+            }
+        }
+
+        removeLast.display();
+
+
+        // Test 4: Insert at Index 0
+        System.out.println("\nTest 4: Insert at Index 0");
+
+        SinglyLinkedList insertAtZero = new SinglyLinkedList();
+
+        insertAtZero.addLast(new Song("B", "Artist", 100));
+        insertAtZero.addLast(new Song("C", "Artist", 100));
+        insertAtZero.add(0, new Song("A", "Artist", 100));
+
+        insertAtZero.display();
     }
 }
